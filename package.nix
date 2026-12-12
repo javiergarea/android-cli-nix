@@ -6,11 +6,11 @@
 }:
 
 let
-  version = "1.1.17123800";
+  version = "1.1.17205650";
 
   platformHashes = {
-    "x86_64-linux" = "sha256-+y1zQLMWnlTkVrRK0zLbuSlabUcSjbh9D5gQ5ynSPT0=";
-    "aarch64-darwin" = "sha256-yfsGcpmmqGSJ1xyicnZVZArnv+DbS4EtmVsypzupRP4=";
+    "x86_64-linux" = "sha256-nx8W1w+3t2CSB1AWGlHSuR+Cr2STsEuMBsbK2TjXvT0=";
+    "aarch64-darwin" = "sha256-cAsAY0y/FLDIZ3LfNAAMtNTzc3rbFVtQR1tqmPZWUdU=";
   };
 
   platformUrls = {
