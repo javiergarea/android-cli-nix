@@ -1,5 +1,9 @@
 # android-cli-nix
 
+> [!WARNING]
+> This repository is archived and no longer maintained.
+> `android-cli` is now available as a package in [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/an/android-cli/package.nix).
+
 [![latest version](https://img.shields.io/github/v/tag/javiergarea/android-cli-nix?label=latest&sort=semver)](https://github.com/javiergarea/android-cli-nix/tags)
 
 Nix package for [Google Android CLI](https://developer.android.com/tools/agents/android-cli), the terminal interface for Android development and agentic workflows.
